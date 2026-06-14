@@ -1,0 +1,437 @@
+{
+  "info": {
+    "name": "Review Book API",
+    "description": null,
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Book API",
+      "item": [
+        {
+          "name": "List Books",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMjA2ZWZjNDhkYmVhZTFkMzRiNWE0NyIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzgwNTIxMzQzLCJleHAiOjE3ODA2MDc3NDN9.Kxbq0tZ2mkpR8-5HDewY5RhVrXdu2tkqV92ZtazX8No",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/books",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "books"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "List Book ById",
+          "protocolProfileBehavior": {
+            "disableBodyPruning": true
+          },
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMjA2ZWZjNDhkYmVhZTFkMzRiNWE0NyIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzgwNTIxMzQzLCJleHAiOjE3ODA2MDc3NDN9.Kxbq0tZ2mkpR8-5HDewY5RhVrXdu2tkqV92ZtazX8No",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/books/6a206e07a2e5b6b7bdbaec40",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "books",
+                "6a206e07a2e5b6b7bdbaec40"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Create Book",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMjA2ZWZjNDhkYmVhZTFkMzRiNWE0NyIsInJvbGUiOiJ1c2VyIiwiaWF0IjoxNzgwNTEwNDgyLCJleHAiOjE3ODA1OTY4ODJ9.xExk9zc8YZkRApGhDi_0vuwonFWn4sWbJSnQ-WXuus8",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/books",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "books"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"Sikur te isha djale\",\n  \"author\": \"Faik Konica\",\n  \"genre\": \"Comedy\",\n  \"publishedYear\": \"1990\",\n  \"availability\": \"false\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Update Books",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUyMTYxMywiZXhwIjoxNzgwNjA4MDEzfQ.3YKkkK0uwtMwxFm2YzUlBWbUauh3k7zHb11M8OFPXuc",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/books/6a1e157908715e09345efafa",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "books",
+                "6a1e157908715e09345efafa"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"genre\": \"Life\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Delete Books",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUyMTYxMywiZXhwIjoxNzgwNjA4MDEzfQ.3YKkkK0uwtMwxFm2YzUlBWbUauh3k7zHb11M8OFPXuc",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/books/6a1e157908715e09345efafa",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "books",
+                "6a1e157908715e09345efafa"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Review API",
+      "item": [
+        {
+          "name": "List Reviews",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUwOTg4MSwiZXhwIjoxNzgwNTk2MjgxfQ.wuerJwKouMVYFMkJtL9aL-bmt_msnIWGvOdwQ3Ks6Nk",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/reviews",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "reviews"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "List Reviews ById",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUwOTg4MSwiZXhwIjoxNzgwNTk2MjgxfQ.wuerJwKouMVYFMkJtL9aL-bmt_msnIWGvOdwQ3Ks6Nk",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/reviews/6a209a1ece2bdfffa325a5b6",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "reviews",
+                "6a209a1ece2bdfffa325a5b6"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        },
+        {
+          "name": "Create Review",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUwOTg4MSwiZXhwIjoxNzgwNTk2MjgxfQ.wuerJwKouMVYFMkJtL9aL-bmt_msnIWGvOdwQ3Ks6Nk",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/reviews",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "reviews"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"book\": \"6a206e07a2e5b6b7bdbaec40\",\n  \"user\": \"6a1dae11479d4ccb1d43ef18\",\n  \"rating\": 10,\n  \"comment\": \"Very meaningful book that represents the life of a  young kid\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Update Reviews",
+          "request": {
+            "method": "PUT",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUwOTg4MSwiZXhwIjoxNzgwNTk2MjgxfQ.wuerJwKouMVYFMkJtL9aL-bmt_msnIWGvOdwQ3Ks6Nk",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/reviews/6a209a1ece2bdfffa325a5b6",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "reviews",
+                "6a209a1ece2bdfffa325a5b6"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"comment\": \"Very meaningful book that represents the life of a  young and lazy kid\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Delete Reviews",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "auth": {
+              "type": "bearer",
+              "bearer": {
+                "key": "token",
+                "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjZhMWRhZTExNDc5ZDRjY2IxZDQzZWYxOCIsInJvbGUiOiJhZG1pbiIsImlhdCI6MTc4MDUwOTg4MSwiZXhwIjoxNzgwNTk2MjgxfQ.wuerJwKouMVYFMkJtL9aL-bmt_msnIWGvOdwQ3Ks6Nk",
+                "type": "string"
+              }
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/reviews/6a206e42a2e5b6b7bdbaec41",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "reviews",
+                "6a206e42a2e5b6b7bdbaec41"
+              ],
+              "query": [],
+              "variable": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "name": "Auth API",
+      "item": [
+        {
+          "name": "Register",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/auth/register",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "auth",
+                "register"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"name\": \"Mari\",\n  \"email\": \"ab61685@ubt-uni.net\",\n  \"password\": \"amari12345\",\n  \"role\": \"user\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        },
+        {
+          "name": "Login",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "auth": {
+              "type": "noauth"
+            },
+            "description": "",
+            "url": {
+              "raw": "http://localhost:3000/auth/login",
+              "protocol": "http",
+              "host": [
+                "localhost:3000"
+              ],
+              "path": [
+                "auth",
+                "login"
+              ],
+              "query": [],
+              "variable": []
+            },
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"email\": \"amarbegolli1@gmail.com\",\n  \"password\": \"amari12345\"\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "variable": []
+}
